@@ -37,3 +37,25 @@ node_modules/
 # The shipped list of the game's pipelines is the owner's to add; its shaders never.
 /pipelines-list/*.bin
 /pipelines-list/*.txt
+
+# Vodka-RDNA4 local files
+/target/
+/game/
+/data/
+/logs/
+/cache/
+/cache-rdna4/
+/diagnostics/
+/release/
+/dist/
+perfil.json
+*.log
+*.bak
+*.pdb
+*.dmp
+*.exe
+*.dll
+*.zip
+*.rar
+*.7z
+

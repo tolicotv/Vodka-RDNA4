@@ -1,0 +1,12 @@
+VODKA RDNA4 V8
+Windows PowerShell: execute Gerar-Release.ps1 para criar uma nova release.
+Para atualizar uma release existente, execute Compilar-Launcher.ps1 -Destination CAMINHO.
+Abra Vodka-Launcher.exe. Nao precisa de BAT ou PowerShell para jogar.
+Logs em logs\; o launcher permanece aberto durante o jogo.
+O launcher usa diretamente vodka.exe e pressupoe dependencias instaladas pelo gerador.
+
+Fork by: tolico | Based on Vodka / Vodka-RDNA
+
+Pular introdução inicial: opção independente, salva no perfil ao jogar. Usa LARP_SKIP_INTRO=1; não pula o carregamento nem outros vídeos.
+
+Menu F9: tema zinc com destaque vermelho #EF4444 via LARP_OVERLAY_THEME. Nao exige recompilar o motor.
